@@ -18,8 +18,7 @@
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Generar número y fecha de creación|
 | | 5. |
-| | 6. |
-| | 7. |
+
 
 ## Excepciones
 
