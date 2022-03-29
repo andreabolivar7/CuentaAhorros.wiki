@@ -4,10 +4,7 @@ La aplicación creara una cuenta de ahorros utilizando los datos del cliente com
 
 La aplicación es versión Stand-alone que crea cuentas de ahorros. 
 
-| Requerimientos | Versión |
-|------|-----|
-| JDK |1.8 o superior|
-| Base de datos |SqLite|
+
 
 
 
