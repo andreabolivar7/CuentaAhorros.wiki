@@ -16,9 +16,9 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| 2. Hacer click sobre botón "crear cuenta"| 3. Validar que los datos no estén vacíos  |
 | | 4. Generar número y fecha de creación|
-| | 5. |
+|5. Hacer click sobre botón "Guardar" |Generar mensaje de creación de cuenta|
 
 
 ## Excepciones
