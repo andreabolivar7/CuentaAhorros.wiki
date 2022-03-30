@@ -9,7 +9,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/633c508e028a95c80501337a07c5f490.gif)|
+| Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/522fb3e2d668f9d1b395058802e429ac.gif)|
 ## Flujo
 
 | Actor | Sistema|
