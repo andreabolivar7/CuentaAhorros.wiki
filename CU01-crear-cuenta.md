@@ -1,8 +1,7 @@
 | Campo| Información|
 | -----| ---- |
-| Autor | Andrea - 24/03/2022 |
 | Nombre | Crear Cuenta |
-| Descripción | La aplicación crea una cuenta de ahorros con los datos del cliente, tipo de identificación y nombres completos además de ello se debe contar con un valor inicial, los tipos de identificación son cédula ciudadana (C.C), tarjeta de identidad (T.I) u otro. |
+| Descripción | La aplicación creara una cuenta de ahorros con los datos del cliente, tipo de identificación y nombres completos además de ello se debe contar con un valor inicial, los tipos de identificación son cédula ciudadana (C.C), tarjeta de identidad (T.I) u otro. |
 | Datos entrada| nombres completos, tipo de identificación y valor inicial |
 | Datos salida| N/A |
 | Actor | cliente |
