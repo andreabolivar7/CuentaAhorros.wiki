@@ -10,6 +10,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/522fb3e2d668f9d1b395058802e429ac.gif)|
+||![mockupcuentaahorros](https://i.picasion.com/pic92/47e9fcea2426c8eb33a92048fd544d18.gif)|
 ## Flujo
 
 | Actor | Sistema|
