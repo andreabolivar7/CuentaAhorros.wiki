@@ -3,3 +3,4 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-crear-cuenta) | Crear Cuenta.   | Alta |
+| [CU02]() | Adicionar-valor   | Alta |
