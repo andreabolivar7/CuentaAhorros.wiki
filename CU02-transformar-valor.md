@@ -6,7 +6,7 @@
 | Datos entrada| adicionar y retirar |
 | Datos salida| creación de cuenta|
 | Actor | cliente |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![mockupcuentaahorros](https://i.picasion.com/pic92/8fe3ff0239773bbef3a4ae9c73686bd7.gif)|
