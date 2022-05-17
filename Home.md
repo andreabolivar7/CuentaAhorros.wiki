@@ -6,8 +6,8 @@ La aplicación creara una cuenta de ahorros con los datos del cliente, en donde 
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-
-
+| Junit4 |4.8.2 o superior|
+| GestorArchivos ||
 
 
 
