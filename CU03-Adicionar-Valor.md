@@ -9,7 +9,7 @@
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Encontrar cuenta|
 | Postcondiciones | N/A |
-| Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/522fb3e2d668f9d1b395058802e429ac.gif)|
+| Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/18e28b33f24362c0fa24aaa79abfd5d0.gif)|
 
 ## Flujo
 
