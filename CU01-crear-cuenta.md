@@ -1,7 +1,6 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Crear Cuenta |
-|Autor|Andrea Bolivar|
 | Descripción | La aplicación creara una cuenta de ahorros con los datos del cliente, tipo de identificación y nombres completos además de ello se debe contar con un valor inicial, este valor puede ser mayor o iguual a "0", los tipos de identificación son cédula ciudadana (C.C), tarjeta de identidad (T.I) u otro. |
 | Datos entrada| nombres completos, tipo de identificación y valor inicial > 0 |
 | Datos salida| numero y fecha de asignación |
@@ -10,7 +9,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/a54bfa28919bbe5b030e4ea785818670.gif)|
-
+|Autor|Andrea Bolivar|
 ## Flujo
 
 | Actor | Sistema|
@@ -27,4 +26,4 @@
 | -----| ---- |
 | 4. Los datos no son vacíos | 4.1. No almaceno  |
 |  | 4.2. Mensaje en pantalla "Datos vacíos"|
-|  | 4.3. Volver a la pantalla de crear cuenta|
+|  | 4.3. Volver a la pantalla principal|
