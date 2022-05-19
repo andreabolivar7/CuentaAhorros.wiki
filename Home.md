@@ -8,7 +8,7 @@ La aplicación creara una cuenta de ahorros con los datos del cliente, generando
 | JDK |1.8 o superior|
 | JCalendar |1.4 o superior|
 | Junit4 |4.8.2 o superior|
-| GestorArchivos ||
+| GestorArchivos |2.0|
 
 
 
