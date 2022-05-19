@@ -1,8 +1,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Retirar valor |
-|Autor|Andrea Bolivar|
-| Descripción | Retirar un valor que sea menor al saldo del valor inicial en la cuenta de ahorros ya creada o buscada. |
+| Descripción | Retirar un valor que sea menor o igual al saldo de la cuenta de ahorros ya creada o encontrada.|
 | Datos entrada| valor a retirar |
 | Datos salida| saldo de la cuenta|
 | Actor | cliente |
@@ -10,7 +9,7 @@
 | Precondiciones  | Encontrar cuenta|
 | Postcondiciones | N/A |
 | Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/c61b7f52dc758153ecdf2971bc34bffa.gif)|
-
+|Autor|Andrea Bolivar|
 ## Flujo
 
 | Actor | Sistema|
