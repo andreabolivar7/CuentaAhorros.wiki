@@ -1,8 +1,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Adicionar valor a la cuenta |
-|Autor|Andrea Bolivar|
-| Descripción | Adicionar un valor mayor que 0 en la cuenta de ahorros ya creada o buscada. |
+| Descripción | Adicionar un valor mayor que 0 en la cuenta de ahorros ya creada o encontrada. |
 | Datos entrada| valor a adicionar |
 | Datos salida| saldo de la cuenta|
 | Actor | cliente |
@@ -10,7 +9,7 @@
 | Precondiciones  | Encontrar cuenta|
 | Postcondiciones | N/A |
 | Mockup| ![mockupcuentaahorros]( https://i.picasion.com/pic92/18e28b33f24362c0fa24aaa79abfd5d0.gif)|
-
+|Autor|Andrea Bolivar|
 ## Flujo
 
 | Actor | Sistema|
@@ -27,4 +26,4 @@
 | -----| ---- |
 | 4. Los datos no son vacíos | 4.1. No se pudo hacer la adición |
 |  | 4.2. Mensaje en pantalla "transacción fallida"|
-|  | 4.3. Volver a la pantalla de adicionar cuenta|
+|  | 4.3. Volver a la pantalla principal|
