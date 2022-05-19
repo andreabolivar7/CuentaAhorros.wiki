@@ -26,4 +26,4 @@
 | -----| ---- |
 | 4. Los datos no son vacíos | 4.1. No se pudo hacer el retiro |
 |  | 4.2. Mensaje en pantalla "retiro fallido"|
-|  | 4.3. Volver a la pantalla de retirar cuenta|
+|  | 4.3. Volver a la pantalla principal|
