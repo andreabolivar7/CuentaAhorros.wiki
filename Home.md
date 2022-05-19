@@ -1,6 +1,6 @@
 ### Proyecto CuentaAhorros
 
-La aplicación creara una cuenta de ahorros con los datos del cliente, generando un numero de cuenta y fecha de creación, posteriormente dejara verificar que ya se haya creado la cuenta, en donde se le permitirá adicionar o retinar dinero de su cuenta creada.  
+La aplicación creara una cuenta de ahorros con los datos del cliente, generando un numero de cuenta y fecha de creación, posteriormente dejara verificar que ya se haya creado correctamente, se le permitirá adicionar o retinar dinero de la cuenta creada.  
 
 ### Herramientas
 | Requerimientos | Versión |
