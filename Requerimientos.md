@@ -1,6 +1,6 @@
 | Código| Descripción | Usuario | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 |Crear una cuenta de ahorros, para crear la cuenta se requiere tipo de identificación, nombres completos y además se debe tener un valor inicial, este valor puede ser o empezar por "0". Automáticamente se le asigna un número y una fecha de creación, posteriormente se permitirá adicionar o retirar dinero de la cuenta de ahorros.| Juan Avila | Andrea Bolivar|
-| RQ02 |Esta funcionalidad permite buscar si la cuenta de ahorros ya existe, para ello se requiere el tipo de identificación y el numero de identificación.| Juan Avila | Andrea Bolivar|
-| RQ03 |Esta funcionalidad permite adicionar en la cuenta de ahorros ya creada, un valor mayor a 0.| Juan Avila | Andrea Bolivar|
-| RQ04 |Esta funcionalidad permite retirar en la cuenta de ahorros ya creada, un valor que sea menor al valor inicial con el que se creo la cuenta en el RQ01.| Juan Avila | Andrea Bolivar|
+| RQ02 |La funcionalidad de "Buscar cuenta" permite buscar si la cuenta de ahorros ya existe, para ello se requiere el tipo de identificación y el numero de identificación.| Juan Avila | Andrea Bolivar|
+| RQ03 |La funcionalidad "Adicionar valor" permite adicionar en la cuenta de ahorros ya creada, un valor mayor a 0.| Juan Avila | Andrea Bolivar|
+| RQ04 |La funcionalidad "Retirar valor" permite retirar en la cuenta de ahorros ya creada, un valor que sea menor al valor inicial con el que se creo la cuenta en el RQ01.| Juan Avila | Andrea Bolivar|
