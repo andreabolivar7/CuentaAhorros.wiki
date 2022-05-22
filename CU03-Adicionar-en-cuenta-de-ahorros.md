@@ -1,7 +1,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Adicionar en cuenta de ahorros|
-| Descripción | Adicionar en cuenta de ahorros un valor mayor que el saldo de la cuenta ya creada o encontrada. |
+| Descripción | Adicionar en una cuenta de ahorros un valor mayor que el saldo de la cuenta ya creada o encontrada. |
 | Datos entrada| valor a adicionar |
 | Datos salida| saldo de la cuenta|
 | Actor | cliente |
