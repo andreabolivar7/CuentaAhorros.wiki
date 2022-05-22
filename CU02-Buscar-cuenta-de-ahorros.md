@@ -3,7 +3,7 @@
 | Nombre | Buscar cuenta de ahorros |
 | Descripción | Buscar una cuenta de ahorros que ya este creada, para ello se necesitara ingresar el numero de identificación. |
 | Datos entrada| numero de identificación  |
-| Datos salida| Datos de la cuenta creada |
+| Datos salida| Datos de la cuenta creada como el nombre, tipo de identificación y número de asignación|
 | Actor | cliente |
 | Requerimiento  base  | RQ02|
 | Precondiciones  | Cuenta creada|
