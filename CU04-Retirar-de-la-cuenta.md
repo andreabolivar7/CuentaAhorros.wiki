@@ -15,7 +15,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar datos de entrada| |
-| 2. Hacer click sobre botón "Retirar" | 2.1. Validar que los datos no estén vacíos | 
+| 2. Hacer click sobre botón "Aceptar" | 2.1. Validar que los datos no estén vacíos | 
 | | 2.2. Validar el valor|
 |3. Mostrar el saldo de la cuenta modificado| |
 
